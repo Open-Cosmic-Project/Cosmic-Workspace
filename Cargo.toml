@@ -14,6 +14,7 @@ members = [
 exclude = [
   "core/corchd",        # Go
   "core/csh",           # C (Custom Shell / ZSH)
+  "core/gcu-fc",        # No existe Cargo.toml
   "ui/creationde",      # C++ / CMake
   "tools/bin",          # binarios compilados
   "tools/cosmic-build", # Go y C++
