@@ -29,13 +29,6 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ninja-build ccache lld
 
-      - name: Preparar Toolchain de compilación cruzada
-        run: |
-          # Cambiamos al directorio del proyecto para que el script encuentre las rutas correctamente
-          cd tree
-          chmod +x ../../toolchain/prebuilds.sh
-          ../../toolchain/prebuilds.sh --install --yes
-
       - name: Descargar el árbol (sin el kernel)
         run: |
           git config --global user.name "cosmic-ci"
@@ -45,6 +38,12 @@ jobs:
           repo init -u https://github.com/Open-Cosmic-Project/Cosmic-Manifest.git \
             -b eventhorizon -g "desktop-dev" --no-clone-bundle
           repo sync -j4 -c --no-tags --no-clone-bundle
+
+      - name: Preparar Toolchain de compilación cruzada
+        working-directory: tree
+        run: |
+          chmod +x ../../toolchain/prebuilds.sh
+          ../../toolchain/prebuilds.sh --install --yes
 
       - name: cargo check de todo el workspace
         working-directory: tree
