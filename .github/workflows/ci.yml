@@ -40,6 +40,7 @@ jobs:
           repo sync -j4 -c --no-tags --no-clone-bundle
 
       - name: Preparar Toolchain de compilación cruzada
+        working-directory: tree
         run: ./toolchain/prebuilds.sh --install --yes
 
       - name: cargo check de todo el workspace
