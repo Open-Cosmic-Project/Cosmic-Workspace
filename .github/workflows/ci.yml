@@ -45,7 +45,7 @@ jobs:
 
       - name: Verificar las dependencias necesarias para compilación
         working-directory: tree
-        run: ./toolcahin/prebuilds.sh --install --yes
+        run: ./toolchain/prebuilds.sh --install --yes
 
       - name: cargo check de todo el workspace
         working-directory: tree
