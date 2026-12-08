@@ -49,8 +49,8 @@ jobs:
 
       - name: cargo check de todo el workspace
         working-directory: tree
-        run: cargo check --workspace --offline
+        run: cargo check --workspace
 
       - name: Hito 1
         working-directory: tree
-        run: ./cosmic-build milestone1
+        run: ./cosmic-build -v -channel eventhorizon -j $(nproc) milestone1
