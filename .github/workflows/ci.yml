@@ -49,7 +49,7 @@ jobs:
 
       - name: Verificar librerías necesarias
         working-directory: tree
-        run: ./toolchain/needed-libs.sh
+        run: ./toolchain/needed_libs.sh
 
       - name: cargo check de todo el workspace
         working-directory: tree
