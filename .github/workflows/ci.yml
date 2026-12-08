@@ -47,6 +47,10 @@ jobs:
         working-directory: tree
         run: ./toolchain/prebuilds.sh --install --yes
 
+      - name: Verificar librerías necesarias
+        working-directory: tree
+        run: ./toolchain/needed-libs.sh
+
       - name: cargo check de todo el workspace
         working-directory: tree
         run: cargo check --workspace
