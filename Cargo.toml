@@ -5,7 +5,6 @@ members = [
   "daemons/[!.]*",
   "ui/[!.]*",
   "libs/[!.]*",
-  "pkg/sps",
   "sdk/[!.]*",
   "tools/[!.]*",
 ]
@@ -20,7 +19,6 @@ exclude = [
   "tools/cosmic-build", # Go y C++
   "tools/cad",          # comentado hasta que compile
   "ui/theme_engine",    # Rust, más no tiene su propio Cargo.toml por el momento :D
-  "pkg/sps/core/src",   # Excluir src para que no sea tratado como un crate independiente
 ]
 
 # Hito 1 acordado (CosmicOS v0.2.8 / 7.7)
@@ -28,7 +26,6 @@ default-members = [
   "core/cinitd",
   "core/kernel.root",
   "core/clauncher",
-  "pkg/sps",
   "libs/cosmic-core",
   "tools/cosmic-repo",
 ]
