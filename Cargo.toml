@@ -3,6 +3,7 @@ resolver = "2"
 members = [
   "core/[!.]*",
   "daemons/[!.]*",
+  "ui/phanteonwm",
   "ui/[!.]*",
   "libs/[!.]*",
   "sdk/[!.]*",
@@ -14,7 +15,6 @@ exclude = [
   "core/corchd",        # Go
   "core/csh",           # C (Custom Shell / ZSH)
   "core/gcu-fc",        # No existe Cargo.toml
-  "ui/creationde",      # C++ / CMake
   "tools/bin",          # binarios compilados
   "tools/cosmic-build", # Go y C++
   "tools/cad",          # comentado hasta que compile
